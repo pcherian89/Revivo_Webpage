@@ -19,7 +19,7 @@ import { areaImage, panelImage } from "@/content/pilot-images";
 import type { RelatedProduct } from "@/content/products";
 import { cn } from "@/lib/cn";
 import { DIM_LIME, MID_LIME, orthogonal, SIGNAL, type Point } from "@/lib/signal";
-import { flash, signalClock } from "@/lib/signal-clock";
+import { flash, lightMind, signalClock } from "@/lib/signal-clock";
 import { DomainPanel } from "./DomainPanel";
 import { SignalNode } from "./SignalNode";
 import { useAnchors } from "./useAnchors";
@@ -217,6 +217,7 @@ export function DomainExplorer({
         {
           at: length - 2,
           fire: () => {
+            lightMind();
             if (!window.matchMedia("(min-width: 64rem)").matches) {
               flash(coreNodeRef.current, [{ transform: "scale(1.8)" }, { transform: "scale(1)" }], 700);
               return;

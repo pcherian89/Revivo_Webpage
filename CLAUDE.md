@@ -21,11 +21,12 @@ the product's own page (enforced by `check:copy`).
 
 - **Master tagline (exactly as written, hero h1 only): "Pulse of Sport. Mind of the Game."** (approved Oct 2026) — two
   sentences, one statement, one `h1`, on two lines ("Pulse of Sport." / "Mind of the Game."), same size and weight,
-  line-height ≈0.92. Only "Pulse" and "Mind" in lime. The running pulse never sits between
+  line-height ≈0.92. "Pulse" is lime; "Mind" is white and lights lime for a moment each time the running light
+  reaches a core (hero signal core, Intelligence Layer: `lightMind()` in `signal-clock.ts`; trial, owner reviewing, Dec 2026). The running pulse never sits between
   the lines (desktop: beneath the buttons; phones: beneath the headline). No other slogans on the homepage. "AI" stays out of the tagline (overused) and appears once in the hero,
   in the supporting copy ("AI-powered digital solutions"). Retired taglines: "AI built for the pulse of sport.",
   "Pulse of Sport. Power of AI."
-- Eyebrow: "DIGITAL SOLUTIONS FOR SPORT"
+- Eyebrow: "CUSTOM AI SYSTEMS FOR SPORT" (owner decision, Dec 2026; replaced "Digital solutions for sport")
 - Supporting copy: "Revivo builds AI-powered digital solutions for sport, helping organisations develop athletes, engage
   audiences, manage events and make better decisions." (one phrase per area, in area order)
 - British English throughout visible copy (organisation, programme, analyse).
@@ -160,7 +161,7 @@ proof line links to both prototypes. Always "Revivo Impact", "prototype" and "fi
 
 ## 6. Component structure
 
-- `src/content/explorer.ts` — the four zones and sixteen capabilities (single source for map, HTML and panels).
+- `src/content/explorer.ts` — the four zones and twelve capabilities (single source for map, HTML and panels).
 - `src/content/products.ts` — internal product ↔ capability links; only showcased products reach the browser.
 - `src/content/home.ts` — hero, process and final CTA copy. `src/content/enquiry.ts` — form options.
 - `src/components/scenes/` — `HeroScene`, `ProcessScene`, `FinalCtaScene`.

@@ -62,7 +62,7 @@ export function HeroScene() {
           </span>{" "}
           <span className="hero-mask">
             <span style={delay(520)}>
-              <span className="text-lime">{headline.line2.accent}</span>
+              <span id="hero-mind-word">{headline.line2.accent}</span>
               {headline.line2.rest}
             </span>
           </span>

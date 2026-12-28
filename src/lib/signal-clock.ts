@@ -107,3 +107,20 @@ export function flash(el: Element | null, keyframes: Keyframe[], duration = 900)
   if (!el || typeof (el as HTMLElement).animate !== "function") return;
   (el as HTMLElement).animate(keyframes, { duration, easing: "cubic-bezier(0.25, 1, 0.5, 1)" });
 }
+
+/**
+ * The headline acts out the signal journey: "Pulse" is always lime (the live signal), and "Mind" lights lime for a
+ * moment whenever the running light reaches a core (the hero's signal core, the Intelligence Layer).
+ */
+export function lightMind() {
+  flash(
+    document.getElementById("hero-mind-word"),
+    [
+      { color: "var(--color-ink)" },
+      { color: "var(--color-lime)", offset: 0.12 },
+      { color: "var(--color-lime)", offset: 0.6 },
+      { color: "var(--color-ink)" },
+    ],
+    1800,
+  );
+}

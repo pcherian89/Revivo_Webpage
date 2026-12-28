@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { flash, signalClock } from "@/lib/signal-clock";
+import { flash, lightMind, signalClock } from "@/lib/signal-clock";
 import { dataMarks, PULSE_HALF, pulseSegment, SIGNAL, type Point } from "@/lib/signal";
 import { visibleRect } from "./visibleRect";
 
@@ -73,6 +73,7 @@ export function HeroSignal() {
               {
                 at: toCore,
                 fire: () => {
+                  lightMind();
                   flash(
                     rippleRef.current,
                     [

@@ -7,8 +7,11 @@
  */
 
 export const hero = {
-  eyebrow: "Digital solutions for sport",
-  /** The master tagline: two sentences, one statement, one h1. "Pulse" and "Mind" in lime. */
+  eyebrow: "Custom AI systems for sport",
+  /**
+   * The master tagline: two sentences, one statement, one h1. "Pulse" is lime; "Mind" lights lime for a moment
+   * each time the running signal reaches a core (the body of the line, then its mind).
+   */
   headline: {
     line1: { pulse: "Pulse", rest: " of Sport." },
     line2: { accent: "Mind", rest: " of the Game." },
